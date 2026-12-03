@@ -35,7 +35,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - id: matrix
         name: Evaluate test matrix
         run: |
@@ -67,7 +67,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           enable_kvm: ${{ matrix.enable_kvm }}
           extra_nix_config: system-features = ${{ matrix.system_features }}
@@ -104,7 +104,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           enable_kvm: true
           extra_nix_config: |
@@ -140,7 +140,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           enable_kvm: false
           extra_nix_config: |
